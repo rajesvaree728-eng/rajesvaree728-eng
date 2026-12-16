@@ -1,6 +1,6 @@
 # Hi, I'm Rajeshwari Lohar
 
-### Aspiring Front-End Developer | Web UI & Interactive Experiences
+###  Front-End Developer | Web UI & Interactive Experiences
 
 I build responsive websites and interactive user interfaces with a focus on clean layouts, usability, and maintainable code.
 
